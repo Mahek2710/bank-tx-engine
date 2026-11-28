@@ -74,7 +74,7 @@ backend-ledger/
 Clone the repository:
 
 ```bash
-git clone https://github.com/ankurdotio/backend-ledger.git
+git clone https://github.com/Mahek2710/bank-tx-engine.git
 cd backend-ledger
 ```
 
